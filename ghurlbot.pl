@@ -54,16 +54,20 @@
 # discussed. Check first if RRSAgent is present and assume that the
 # minutes will indeed be generated. This requires a modification in
 # scribe.perl to add a predictable ID to the minutes, e.g., an ID
-# formed from the URL of the issue or issue comment.
+# formed from the URL of the issue or issue comment. Another way could
+# be to let gb watch for RRSAgent's message that it created minutes,
+# after which it forks a process that waits a bit, then scans
+# RRSAgent's minutes for the ID attributes of its own "created..."
+# messages, and patches the GitHub issues with "(see
+# [minutes](link-to-minutes))".
 #
 # Created: 2022-01-11
 # Author: Bert Bos <bert@w3.org>
 #
-# Copyright © 2022-2025 World Wide Web Consortium, (Massachusetts Institute
-# of Technology, European Research Consortium for Informatics and
-# Mathematics, Keio University, Beihang). All Rights Reserved. This
-# work is distributed under the W3C® Software License
-# (http://www.w3.org/Consortium/Legal/2015/copyright-software-and-document)
+# Copyright © 2022-2026 World Wide Web Consortium. All Rights
+# Reserved. This work is distributed under the W3C® Software and
+# Document License
+# (https://www.w3.org/Consortium/Legal/copyright-software)
 # in the hope that it will be useful, but WITHOUT ANY WARRANTY;
 # without even the implied warranty of MERCHANTABILITY or FITNESS FOR
 # A PARTICULAR PURPOSE.
